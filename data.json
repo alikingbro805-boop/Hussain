@@ -1,0 +1,84 @@
+{
+  "settings": {
+    "storeName": "RedNox Online Shop",
+    "upiId": "yourupi@upi",
+    "qrPhotoUrl": "",
+    "secretPass": "admin123"
+  },
+  "admins": [],
+  "categories": [
+    {
+      "id": "cat_1",
+      "name": "📱 Electronics"
+    },
+    {
+      "id": "cat_2",
+      "name": "👕 Clothing & Fashion"
+    },
+    {
+      "id": "cat_3",
+      "name": "🎮 Games & Accounts"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_1",
+      "categoryId": "cat_1",
+      "title": "Wireless Earbuds Pro",
+      "description": "High quality bluetooth wireless earbuds with noise cancellation & long battery life.",
+      "price": 1299,
+      "photoUrl": "https://picsum.photos/400/300?random=1",
+      "stock": 25
+    },
+    {
+      "id": "prod_2",
+      "categoryId": "cat_1",
+      "title": "Smartwatch Ultra 8",
+      "description": "Full touch display smartwatch with heart rate monitoring, sports modes & notifications.",
+      "price": 1999,
+      "photoUrl": "https://picsum.photos/400/300?random=2",
+      "stock": 15
+    },
+    {
+      "id": "prod_3",
+      "categoryId": "cat_2",
+      "title": "Premium Cotton Oversized T-Shirt",
+      "description": "100% Pure Combed Cotton T-Shirt. Breathable & trendy aesthetic fit.",
+      "price": 699,
+      "photoUrl": "https://picsum.photos/400/300?random=3",
+      "stock": 50
+    },
+    {
+      "id": "prod_4",
+      "categoryId": "cat_3",
+      "title": "VIP Game Pass Subscription",
+      "description": "30 Days Access to all premium games, instant digital delivery.",
+      "price": 499,
+      "photoUrl": "https://picsum.photos/400/300?random=4",
+      "stock": 100
+    },
+    {
+      "id": "prod_1786519244256",
+      "categoryId": "cat_1",
+      "title": "google ai",
+      "description": "google pro plan",
+      "price": 1,
+      "photoUrl": "https://picsum.photos/400/300?random=54",
+      "stock": 20
+    }
+  ],
+  "cart": {},
+  "orders": [],
+  "users": {
+    "6506288872": {
+      "username": "Hussain_xd",
+      "first_name": "𝙷𝚞𝚜𝚜𝚊𝚒𝚗",
+      "last_seen": "2026-08-12T07:20:44.255Z"
+    },
+    "5603246329": {
+      "username": "Zayn0228",
+      "first_name": "M",
+      "last_seen": "2026-08-12T07:21:04.597Z"
+    }
+  }
+}

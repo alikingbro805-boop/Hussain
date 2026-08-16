@@ -1,0 +1,884 @@
+{
+  "settings": {
+    "storeName": "RedNox Store",
+    "currency": "USD",
+    "ownerUsername": "@Hussain_xd",
+    "adminIds": [
+      "6506288872",
+      "1918573072",
+      "6665651781",
+      "7761087029",
+      "7107553688",
+      "8571302200",
+      "5603246329"
+    ],
+    "binanceApiKey": "QlVUAIm0zrAsn4Wwy2o6zMRQi4hsqQYctSVFQGQIg9Xs0voX0uBtcwWgVS0dWFR3",
+    "binanceApiSecret": "tCUuZwlEdKktWqBznoFYPZssTVpRUvTNEBkIw9LlU8B9TUzNcgnmKZSHOMhE6dys",
+    "paymentMethods": {
+      "binance_pay": "1245075177",
+      "usdt_bep20": "0x1245075177BEP20AddressHolder"
+    },
+    "maintenanceMode": true,
+    "requiredChannels": [
+      {
+        "id": "chan_1786850755228",
+        "name": "@hf8ballpoolofficial",
+        "username": "@hf8ballpoolofficial",
+        "link": "https://t.me/hf8ballpoolofficial"
+      }
+    ],
+    "forceJoinEnabled": true,
+    "prodSellerApiKey": "psk_be696fc735765f624c51887d06f0b7b607f8a85769a15e6a",
+    "featureToggles": {
+      "couponsEnabled": true,
+      "referralsEnabled": true,
+      "reviewsEnabled": true,
+      "channelRestockEnabled": true,
+      "searchEnabled": true,
+      "lowStockAlertsEnabled": true,
+      "referralCommissionPercent": 5,
+      "referralRewardMode": "cash",
+      "membershipEnabled": true
+    },
+    "referralMilestoneSettings": {
+      "m1Target": 5,
+      "m1DiscountPercent": 10,
+      "m2Target": 10,
+      "m2DiscountPercent": 25,
+      "m3Target": 15,
+      "m3DiscountPercent": 50
+    },
+    "membershipTiers": [
+      {
+        "key": "bronze",
+        "name": "🥉 Bronze",
+        "minSpent": 0,
+        "discountPercent": 0,
+        "perks": [
+          "0% discount on all purchases",
+          "Access to all products"
+        ]
+      },
+      {
+        "key": "silver",
+        "name": "🥈 Silver",
+        "minSpent": 20,
+        "discountPercent": 3,
+        "perks": [
+          "3% discount on all purchases",
+          "Priority support"
+        ]
+      },
+      {
+        "key": "gold",
+        "name": "🥇 Gold",
+        "minSpent": 150,
+        "discountPercent": 5,
+        "perks": [
+          "5% discount on all purchases",
+          "Early access to new products",
+          "Priority support"
+        ]
+      },
+      {
+        "key": "platinum",
+        "name": "💎 Platinum",
+        "minSpent": 500,
+        "discountPercent": 7,
+        "perks": [
+          "7% discount on all purchases",
+          "Exclusive products",
+          "VIP support",
+          "Early access"
+        ]
+      },
+      {
+        "key": "vip",
+        "name": "👑 VIP",
+        "minSpent": 1000,
+        "discountPercent": 10,
+        "perks": [
+          "10% discount on all purchases",
+          "All Platinum perks",
+          "Custom deals"
+        ]
+      }
+    ],
+    "customButtonLabels": {
+      "btn_products": "🛍 Products Catalog  -style:green"
+    }
+  },
+  "categories": [],
+  "products": [
+    {
+      "id": "prod_ps_8f2106fe",
+      "prodsellerProductId": "6a2fda51035a6d898f2106fe",
+      "categoryId": null,
+      "name": "Capcut Pro 1 Month FW",
+      "title": "Capcut Pro 1 Month FW",
+      "price": 3,
+      "wholesaleCost": 1.29,
+      "description": "-Full 30 days private Pro Team account .\n-Maximum 2 devices , with full warranty .\n-Stable Account full 30 days (no 7days renew ).\n-Login to mobile App first next to laptop (desktop App no web) via QR code .",
+      "photoUrl": "https://projuktihub.com/wp-content/uploads/2025/10/capcut-pro.jpg",
+      "stock": 191,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.327Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_8f2106ff",
+      "prodsellerProductId": "6a2fdb4f035a6d898f2106ff",
+      "categoryId": null,
+      "name": "Canva Pro Admin (500 invitations)",
+      "title": "Canva Pro Admin (500 invitations)",
+      "price": 12.5,
+      "wholesaleCost": 6.5,
+      "description": "You will get a full  email access.\nAfter chack secure your email and change the password.\nThe product is verified with documents and full activated.\nDon't try to change the email or the classroom name .\n",
+      "photoUrl": "https://payhip.com/cdn-cgi/image/format=auto/https://pe56d.s3.amazonaws.com/o_1iuu1fko51epk1gqk11r51f2411l1r.jpg",
+      "stock": 0,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": false
+    },
+    {
+      "id": "prod_ps_63aedcbd",
+      "prodsellerProductId": "6a2fe23a1c8697b163aedcbd",
+      "categoryId": null,
+      "name": "Microsoft Office 365 Plus 1 year",
+      "title": "Microsoft Office 365 Plus 1 year",
+      "price": 2,
+      "wholesaleCost": 0.29,
+      "description": "Microsoft Office 365 Plus – 1 Month + 11 Months (GIFT) Subscription\n\nWhat's Included:\n• Microsoft Word\n• Microsoft Excel\n• Microsoft PowerPoint\n• Microsoft OneNote\n• Microsoft Forms\n• 1TB OneDrive Cloud Storage\n\nProduct Details:\n• Subscription Duration: 1 Month (Guaranteed) + 11 Months (GIFT)\n• Supported Devices: Up to 5 Windows PCs\n• Cloud Storage: 100GB OneDrive\n• Delivery: Instant Digital Delivery after payment\n\nAccount Delivery:\nAfter your payment is confirmed, you will receive your account in the following format:\n\nEmail : Password",
+      "photoUrl": "https://buyantiviruskey.in/cdn/shop/files/Office_365_Professional_Plus_5_Devices_Key.webp?v=1753965969",
+      "stock": 105,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_cc0d3d9d",
+      "prodsellerProductId": "6a2ff705dbe65bbecc0d3d9d",
+      "categoryId": null,
+      "name": "✉️ Emails Outlook/hotmail",
+      "title": "✉️ Emails Outlook/hotmail",
+      "price": 0.1,
+      "wholesaleCost": 0.02,
+      "description": "full email Access + OTP\nFormat : email|password|token\nOTP link : https://dongvanfb.net/read_mail_box/",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCNqsvVyQOtCjFwRmpIwPHo34qiOdNwe1ftw&s",
+      "stock": 495,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_25da2c66",
+      "prodsellerProductId": "6a31035939dc014325da2c66",
+      "categoryId": null,
+      "name": "Gemini Pro 18Months (link)",
+      "title": "Gemini Pro 18Months (link)",
+      "price": 3,
+      "wholesaleCost": 0.53,
+      "description": "Google Storage 5 TB Subscription 18 Month \n-No VPN or CC required for activation ! just click to activate and Dooooomm !!!\n- Activation Link (Global)\n-you can invite 5 member of your family of your friends to get also pro plan \n-Plz dont stock the link more than 24 hours !\n",
+      "photoUrl": "https://cdn.shopify.com/s/files/1/0816/2495/7209/files/2025_-_2025-12-10T002455.404.jpg?v=1765319193",
+      "stock": 291,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_167242c3",
+      "prodsellerProductId": "6a3136d8ccc64c91167242c3",
+      "categoryId": null,
+      "name": "Coursera Plus 12 Months",
+      "title": "Coursera Plus 12 Months",
+      "price": 2.8,
+      "wholesaleCost": 0.84,
+      "description": "You will receive a fully activated, ready-to-use account.\nFull access to the Coursera Plus library for the entire subscription period\nAccredited certificates issued in your real name\nThe account is private and not shared with anyone else\nLearn anytime, anywhere, and at your own pace\n📌 Account Information:\n✔ This is an Organization Plus (Org+) account\n✔ This is NOT a card purchase account\n✔ So, you will NOT see any billing or purchase history\n✔ You may see a top organization logo in Coursera\n✔ However, NO organization details will appear on certificates\n✔ You will get certificates in YOUR OWN NAME\n✔ You can access and complete ALL available courses\n🔗 Join Link:\nhttps://www.coursera.org/programs/eightfold-pliic\n⚠️ Please save this link. If your premium access is ever removed, simply open the link again and click “Join” — you will regain access instantly.",
+      "photoUrl": "https://images.g2a.com/300x400/1x1x1/coursera-plus-1-year-coursera-account-global-i10000505507001/043815ab357748edb2be5182",
+      "stock": 0,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": false
+    },
+    {
+      "id": "prod_ps_47835653",
+      "prodsellerProductId": "6a316a7b1777fc2347835653",
+      "categoryId": null,
+      "name": "Canva Pro 2 yrs FW",
+      "title": "Canva Pro 2 yrs FW",
+      "price": 6,
+      "wholesaleCost": 0.5,
+      "description": "-Activation in email's customers(Full Private Account).\n-Full warranty 2 yrs im Canva pro Edu.\n-All pro features is activated even All AI features .",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpqagKqMEAYfajhHl67Xt_NITxxvJmhUjCtg&s",
+      "stock": 9,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_cf5de314",
+      "prodsellerProductId": "6a39262b5ad41876cf5de314",
+      "categoryId": null,
+      "name": "Netflix 5 profiles Full Access",
+      "title": "Netflix 5 profiles Full Access",
+      "price": 3,
+      "wholesaleCost": 2,
+      "description": "Netflix 5 profiles/4 screens\nYou will get a full access  Netflix account .\nYou can create 5 Profiles with PINs.\nformat : Email | emailPassword |Netflix Password\n25D Warranty\nSome countries (1%) require VPN",
+      "photoUrl": "https://static.vecteezy.com/system/resources/previews/017/396/804/non_2x/netflix-mobile-application-logo-free-png.png",
+      "stock": 3,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_df9660b1",
+      "prodsellerProductId": "6a4bf6b502999800df9660b1",
+      "categoryId": null,
+      "name": "Capcut Pro 7D FW",
+      "title": "Capcut Pro 7D FW",
+      "price": 1,
+      "wholesaleCost": 0.15,
+      "description": "",
+      "photoUrl": "",
+      "stock": 10,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_45a43e8c",
+      "prodsellerProductId": "6a54b931351561c645a43e8c",
+      "categoryId": null,
+      "name": "Notion Plus 12M",
+      "title": "Notion Plus 12M",
+      "price": 3.5,
+      "wholesaleCost": 1.4,
+      "description": "✅ Account email:pass given\n✅ This is Notion Education Plus Account\n✅ Email change is allowed\n✅ 12 Month\n✅ Reset account security after login\n✅ To login go to outlook.com first then login there and login with same email:pass on notion too\n\nFormat \nMail/Hotmail password/notion password",
+      "photoUrl": "https://eduemailshop.com/wp-content/uploads/2023/02/Benefit-Notion-Personal-Pro-1-Year-Edu-Email-Shop.webp",
+      "stock": 0,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": false
+    },
+    {
+      "id": "prod_ps_45a46872",
+      "prodsellerProductId": "6a554c34351561c645a46872",
+      "categoryId": null,
+      "name": "ICLOUD MAIL ",
+      "title": "ICLOUD MAIL ",
+      "price": 0.2,
+      "wholesaleCost": 0.058,
+      "description": "It's an email service not apple id .\nTou will get icloud email format Email | Token \n1-oepn : https://mail.congas.uk/\n2-Click import accounts\n3-put the emails by one or by bulk \n4-Done ! you will get access to inbox \n-----------\nThis service isnt to activate Apple ",
+      "photoUrl": "",
+      "stock": 259,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_6fc160b2",
+      "prodsellerProductId": "6a5b873847b606c66fc160b2",
+      "categoryId": null,
+      "name": "Adobe Express 12M",
+      "title": "Adobe Express 12M",
+      "price": 4,
+      "wholesaleCost": 0.84,
+      "description": "- You will receive a redeem link , open it and login with your email you will upgraded instantly to Premium member of adobe express for 12 months .\n- No VPN , No VISA or payemnt required , simple As 1+1=2",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzFznbCMOXY6p4gwbjbvhfh0PveMh1v2KsSytFylYWEw&s=10",
+      "stock": 4,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_bb382958",
+      "prodsellerProductId": "6a6207cf92969197bb382958",
+      "categoryId": null,
+      "name": "iLovePdf Premium 1Yr",
+      "title": "iLovePdf Premium 1Yr",
+      "price": 2.2,
+      "wholesaleCost": 0.5,
+      "description": "🔻 Full access to all iLovePDF tools\n🔻 Unlimited document processing\n🔻 Access across Web, Mobile, and Desktop\n🔻 Digital Signatures\n🔻 Ad-free experience\n🔻 Regional file processing\n🔻 2000 AI Credits\n✅ You are give email:pass of ILovePdf\nDelivery instructions:\n⚡️Login to ILovePdf wesbite with email:pass given and change passowrd of account.\n",
+      "photoUrl": "https://store-images.s-microsoft.com/image/apps.41602.13704106544145159.2361cf1c-5c7c-45c0-9e88-9fa895103db1.bc03d44c-ef7a-40d7-af20-00597ee5cbb5?h=210",
+      "stock": 0,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": false
+    },
+    {
+      "id": "prod_ps_f2f79b85",
+      "prodsellerProductId": "6a6dfd4b1195a651f2f79b85",
+      "categoryId": null,
+      "name": "Windows 11 Pro Lifetime Key",
+      "title": "Windows 11 Pro Lifetime Key",
+      "price": 4,
+      "wholesaleCost": 1.4,
+      "description": "You will receive a Windows 11 Pro Retail product Online key for 1 PC.\nThis is a lifetime activation with a satisfying lifetime warranty.\n\n• Genuine Windows 11 Pro Retail key\n• One-time purchase, no subscription\n• Lifetime activation for 1 PC\n• Online activation\n• Instant and automatic delivery",
+      "photoUrl": "",
+      "stock": 39,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_2c09449a",
+      "prodsellerProductId": "6a71db455bc8d9bc2c09449a",
+      "categoryId": null,
+      "name": "Leonardo Ai 1 Month",
+      "title": "Leonardo Ai 1 Month",
+      "price": 3.8,
+      "wholesaleCost": 1,
+      "description": "Leonardo AI Essentials – 1 Month Full Access (Private Account)\nThis package includes 8,500 AI Credits and provides direct login access using Leonardo AI email and password credentials—no C**** login required.",
+      "photoUrl": "",
+      "stock": 0,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": false
+    },
+    {
+      "id": "prod_ps_8ba101e8",
+      "prodsellerProductId": "6a7826d9cf6984bb8ba101e8",
+      "categoryId": null,
+      "name": "Figma Pro Edu 2yrs",
+      "title": "Figma Pro Edu 2yrs",
+      "price": 13.5,
+      "wholesaleCost": 7,
+      "description": "Figma Pro Education Plan 2 year\nVery stable accounts , no issue since 6 months .\nFormat, email | password\n(figma and hotmail password same)\n🔥 The Make feature is now available in Opus 4.7\n🔥 Get 3,000 credits per month.\nnote: Never change email figma",
+      "photoUrl": "https://play-lh.googleusercontent.com/H_ImRi06A7rPfQflyj2H56OG2AEfy2sTHWFFIYzUmY43IZc0vIneRCjUO29D7hP7JyG7YwKQsl5s2-NO1ys_1A",
+      "stock": 3,
+      "keyPool": [],
+      "createdAt": "2026-08-12T07:39:40.328Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_170e2e1b",
+      "prodsellerProductId": "6a7ca5a1c067993e170e2e1b",
+      "categoryId": null,
+      "name": "Duolingo Super 1 Month Private",
+      "title": "Duolingo Super 1 Month Private",
+      "price": 0.45,
+      "wholesaleCost": 0.4,
+      "description": "Super Duolingo Private Account 30 days\n\nLarge Amounts available\n100% Funtional Account\nThe cheapest in the market\nAccount ready to use or resell",
+      "photoUrl": "https://images.g2a.com/300x400/1x1x1/duolingo-super-1-month-duolingo-account-global-i10000510006002/6da1376103d14eeb8883b842",
+      "stock": 0,
+      "keyPool": [],
+      "createdAt": "2026-08-12T16:37:13.041Z",
+      "inStock": false
+    },
+    {
+      "id": "prod_ps_b4b5e732",
+      "prodsellerProductId": "6a57be8102cd0192b4b5e732",
+      "categoryId": null,
+      "name": "Spotify Premium 2Months",
+      "title": "Spotify Premium 2Months",
+      "price": 0.75,
+      "wholesaleCost": 0.7,
+      "description": "You will get Full access Account of Spotify premium 2 Months.\nFormat ; email | emailPassword | spotofyPassword .\n",
+      "photoUrl": "https://images.g2a.com/300x400/1x1x1/spotify-premium-subscription-card-individual-2-months-spotify-account-global-i10000036327008/590e065bae653a65930c36ea",
+      "stock": 20,
+      "keyPool": [],
+      "createdAt": "2026-08-16T03:18:48.535Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_fff286f0",
+      "prodsellerProductId": "6a7e3ab79c0c1126fff286f0",
+      "categoryId": null,
+      "name": "CAPCUT PRO 6MONTHS ",
+      "title": "CAPCUT PRO 6MONTHS ",
+      "price": 9.5,
+      "wholesaleCost": 9,
+      "description": "Private account for 6 months .\n3months Backfree Warranry (only)\n\n",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3VQIoVWD4T7NRhrLif_1omTo15yH_kUYTSJ3ADqA7JV7uCV7KIrk7zNc&s=10",
+      "stock": 9,
+      "keyPool": [],
+      "createdAt": "2026-08-16T03:18:55.550Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_8417ffa3",
+      "prodsellerProductId": "6a7f7cab969a96358417ffa3",
+      "categoryId": null,
+      "name": "HBO MAX STANDARD 1Month",
+      "title": "HBO MAX STANDARD 1Month",
+      "price": 1.7,
+      "wholesaleCost": 1.6,
+      "description": "🔥 HBO MAX — STANDARD PLAN 🔥\n\n✅ Private Account\n✅ Password Changeable\n✅ Standard Plan\n✅ Premium Streaming Quality\n✅ Watch Movies & TV Shows\n✅ Access to HBO Originals & Max Exclusives\n✅ Multiple Supported Devices\n✅ Reliable & Secure Login\n✅ Instant Delivery\n✅ Ready to Use",
+      "photoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPofZe5f4k2qFUTQILmvENsehcG_SmHhgzqIsL0zn6KQ&s=10",
+      "stock": 14,
+      "keyPool": [],
+      "createdAt": "2026-08-16T03:18:56.677Z",
+      "inStock": true
+    },
+    {
+      "id": "prod_ps_f2f6e8c7",
+      "prodsellerProductId": "6a6d155f1195a651f2f6e8c7",
+      "categoryId": null,
+      "name": " Windows 10 Pro RETAIL Key",
+      "title": " Windows 10 Pro RETAIL Key",
+      "price": 1,
+      "wholesaleCost": 0.7,
+      "description": "You will receive a Windows 10 Pro Retail product Online key for 1 PC.\nThis is a lifetime activation with a satisfying lifetime warranty.\n📝 How to activate:\n👉 Go to Settings → Activation\n👉 Select Change Product Key\n👉 Enter the purchased key → press Activate\n👉 Wait for the system to confirm activation\n",
+      "photoUrl": "",
+      "stock": 8,
+      "keyPool": [],
+      "createdAt": "2026-08-16T06:42:56.284Z",
+      "inStock": true
+    }
+  ],
+  "users": {
+    "999888777": {
+      "userId": "999888777",
+      "username": "",
+      "firstName": "User",
+      "role": "user",
+      "language": "en",
+      "balance": 100,
+      "joinedAt": "2026-08-12T09:38:07.563Z"
+    },
+    "1918573072": {
+      "userId": 1918573072,
+      "username": "GhostYTDEV",
+      "firstName": "𝗚𝗛𝗢𝗦𝗧 𝗚𝗔𝗠𝗜𝗡𝗚 𝗬𝗧",
+      "role": "admin",
+      "language": "en",
+      "balance": 0,
+      "joinedAt": "2026-08-09T11:57:59.214Z"
+    },
+    "6506288872": {
+      "userId": 6506288872,
+      "username": "Hussain_xd",
+      "firstName": "𝙷𝚞𝚜𝚜𝚊𝚒𝚗",
+      "role": "admin",
+      "language": "en",
+      "balance": 16.97,
+      "joinedAt": "2026-08-09T07:54:48.966Z"
+    },
+    "5603246329": {
+      "userId": 5603246329,
+      "username": "Zayn0228",
+      "firstName": "M",
+      "role": "admin",
+      "language": "en",
+      "balance": 0,
+      "joinedAt": "2026-08-09T08:10:45.252Z"
+    },
+    "7761087029": {
+      "userId": 7761087029,
+      "username": "Hex_Ofc",
+      "firstName": "𝗛𝗘𝗫⁰⁷ 🇵🇰",
+      "role": "admin",
+      "language": "en",
+      "balance": 0,
+      "joinedAt": "2026-08-09T16:36:50.236Z"
+    },
+    "6665651781": {
+      "userId": 6665651781,
+      "username": "Rednox_Bro",
+      "firstName": "Kabeer",
+      "role": "admin",
+      "language": "en",
+      "balance": 0,
+      "joinedAt": "2026-08-09T16:39:58.560Z"
+    },
+    "7107553688": {
+      "userId": 7107553688,
+      "username": "K1024_0x",
+      "firstName": "𝐊𝐇𝐀𝐋𝐈𝐃",
+      "role": "admin",
+      "language": "en",
+      "balance": 0,
+      "joinedAt": "2026-08-12T15:45:09.144Z"
+    },
+    "8571302200": {
+      "userId": 8571302200,
+      "username": "DesertXsupporteam",
+      "firstName": "Desert X Support",
+      "role": "admin",
+      "language": "en",
+      "balance": 0,
+      "joinedAt": "2026-08-12T16:05:28.613Z"
+    },
+    "6921052522": {
+      "userId": 6921052522,
+      "username": "Knox_ofc",
+      "firstName": "Ꮶ𝙽𝙾𝚇⁴⁰⁴",
+      "role": "user",
+      "language": "en",
+      "balance": 0,
+      "joinedAt": "2026-08-16T15:31:59.901Z"
+    },
+    "6846863055": {
+      "userId": 6846863055,
+      "username": "UmarGamingYT",
+      "firstName": "𝗨𝗠𝗔𝗥 𝗚𝗔𝗠𝗜𝗡𝗚 𝗬𝗧",
+      "role": "user",
+      "language": "en",
+      "balance": 0,
+      "joinedAt": "2026-08-16T15:32:00.489Z"
+    }
+  },
+  "carts": {
+    "5603246329": [],
+    "6506288872": [],
+    "6665651781": []
+  },
+  "orders": [
+    {
+      "id": "ORD-179424",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "items": [
+        {
+          "id": "prod_1786262236871",
+          "name": "☁️ Gemini Pro Accounts",
+          "qty": 1,
+          "priceUsd": 0.01
+        }
+      ],
+      "totalAmount": 0.01,
+      "currency": "USD",
+      "paymentMethod": "binance_pay",
+      "paymentProof": "447617819743764480",
+      "status": "approved",
+      "createdAt": "2026-08-09T11:41:15.268Z"
+    },
+    {
+      "id": "ORD-568068",
+      "userId": "5603246329",
+      "username": "Zayn0228",
+      "items": [
+        {
+          "id": "prod_1786262236871",
+          "name": "☁️ Gemini Pro Accounts",
+          "qty": 1,
+          "priceUsd": 0.01
+        }
+      ],
+      "totalAmount": 0.01,
+      "currency": "USD",
+      "paymentMethod": "Wallet Balance",
+      "paymentProof": "Internal Wallet Deduction",
+      "status": "approved",
+      "createdAt": "2026-08-09T12:12:47.418Z"
+    },
+    {
+      "id": "ORD-873664",
+      "userId": "5603246329",
+      "username": "Zayn0228",
+      "items": [
+        {
+          "id": "prod_1786262236871",
+          "name": "☁️ Gemini Pro Accounts",
+          "qty": 1,
+          "priceUsd": 0.01
+        }
+      ],
+      "totalAmount": 0.01,
+      "currency": "USD",
+      "paymentMethod": "binance_pay",
+      "paymentProof": "6386488638",
+      "status": "approved",
+      "createdAt": "2026-08-09T12:14:15.156Z"
+    },
+    {
+      "id": "ORD-345043",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "items": [
+        {
+          "id": "prod_1786262236871",
+          "name": "☁️ Gemini Pro Accounts",
+          "qty": 1,
+          "priceUsd": 0.01
+        }
+      ],
+      "totalAmount": 0.01,
+      "currency": "USD",
+      "paymentMethod": "binance_pay",
+      "paymentProof": "908057985642",
+      "status": "approved",
+      "createdAt": "2026-08-09T12:21:25.731Z"
+    },
+    {
+      "id": "ORD-105691",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "items": [
+        {
+          "id": "prod_1786262236871",
+          "name": "☁️ Gemini Pro Accounts",
+          "qty": 1,
+          "priceUsd": 0.01
+        }
+      ],
+      "totalAmount": 0.01,
+      "currency": "USD",
+      "paymentMethod": "binance_pay",
+      "paymentProof": "2382872852",
+      "status": "rejected",
+      "createdAt": "2026-08-09T12:28:14.351Z"
+    },
+    {
+      "id": "ORD-392955",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "items": [
+        {
+          "id": "prod_1786262236871",
+          "name": "☁️ Gemini Pro Accounts",
+          "qty": 1,
+          "priceUsd": 0.01
+        }
+      ],
+      "totalAmount": 0.01,
+      "currency": "USD",
+      "paymentMethod": "binance_pay",
+      "paymentProof": "8478423752305",
+      "status": "rejected",
+      "createdAt": "2026-08-09T12:31:57.127Z"
+    },
+    {
+      "id": "ORD-739352",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "items": [
+        {
+          "id": "prod_1786279479984",
+          "name": "Gemini link 18 month",
+          "qty": 1,
+          "priceUsd": 0.01
+        }
+      ],
+      "totalAmount": 0.01,
+      "currency": "USD",
+      "paymentMethod": "Wallet Balance",
+      "paymentProof": "Internal Wallet Deduction",
+      "status": "approved",
+      "createdAt": "2026-08-09T12:47:02.127Z"
+    },
+    {
+      "id": "ORD-878915",
+      "userId": "6665651781",
+      "username": "Rednox_Bro",
+      "items": [
+        {
+          "id": "prod_1786279479984",
+          "name": "Gemini link 18 month",
+          "qty": 1,
+          "priceUsd": 0.01
+        }
+      ],
+      "totalAmount": 0.01,
+      "currency": "USD",
+      "paymentMethod": "binance_pay",
+      "paymentProof": "447658218165813248",
+      "status": "approved",
+      "createdAt": "2026-08-09T16:45:23.576Z"
+    },
+    {
+      "id": "ORD-179784",
+      "userId": "6665651781",
+      "username": "Rednox_Bro",
+      "items": [
+        {
+          "id": "prod_ps_cc0d3d9d",
+          "name": "✉️ Emails Outlook/hotmail",
+          "qty": 1,
+          "priceUsd": 0.03
+        }
+      ],
+      "totalAmount": 0.03,
+      "currency": "USD",
+      "paymentMethod": "binance_pay",
+      "paymentProof": "448148280120582144",
+      "status": "approved",
+      "createdAt": "2026-08-12T07:50:03.798Z"
+    },
+    {
+      "id": "ORD-365703",
+      "userId": "6665651781",
+      "username": "Rednox_Bro",
+      "items": [
+        {
+          "id": "prod_ps_cc0d3d9d",
+          "name": "✉️ Emails Outlook/hotmail",
+          "qty": 1,
+          "priceUsd": 0.03
+        }
+      ],
+      "totalAmount": 0.03,
+      "currency": "USD",
+      "paymentMethod": "binance_pay",
+      "paymentProof": "448148904992964608",
+      "status": "approved",
+      "createdAt": "2026-08-12T07:53:58.428Z"
+    },
+    {
+      "id": "ORD-657094",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "items": [
+        {
+          "id": "prod_ps_cc0d3d9d",
+          "name": "✉️ Emails Outlook/hotmail",
+          "qty": 1,
+          "priceUsd": 0.03
+        }
+      ],
+      "totalAmount": 0.03,
+      "currency": "USD",
+      "paymentMethod": "Wallet Balance",
+      "paymentProof": "Internal Wallet Deduction",
+      "status": "approved",
+      "createdAt": "2026-08-12T09:41:02.734Z"
+    },
+    {
+      "id": "ORD-544153",
+      "userId": "5603246329",
+      "username": "Zayn0228",
+      "items": [
+        {
+          "id": "prod_ps_cc0d3d9d",
+          "name": "✉️ Emails Outlook/hotmail",
+          "qty": 1,
+          "priceUsd": 0.03
+        }
+      ],
+      "totalAmount": 0.03,
+      "currency": "USD",
+      "paymentMethod": "Wallet Balance",
+      "paymentProof": "Internal Wallet Deduction",
+      "status": "approved",
+      "createdAt": "2026-08-12T10:16:19.262Z"
+    },
+    {
+      "id": "ORD-229835",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "items": [
+        {
+          "id": "prod_ps_25da2c66",
+          "name": "Gemini Pro 18Months (link)",
+          "qty": 1,
+          "priceUsd": 3
+        }
+      ],
+      "totalAmount": 3,
+      "currency": "USD",
+      "paymentMethod": "Wallet Balance",
+      "paymentProof": "Internal Wallet Deduction",
+      "status": "approved",
+      "createdAt": "2026-08-12T12:01:51.207Z"
+    }
+  ],
+  "usedTrxIds": [
+    "447617819743764480",
+    "83833838",
+    "6386488638",
+    "983298423423",
+    "908057985642",
+    "447658218165813248",
+    "448148280120582144",
+    "448148904992964608"
+  ],
+  "tickets": [
+    {
+      "id": "TICKET-504234",
+      "userId": "5603246329",
+      "username": "Zayn0228",
+      "issueText": "Hi bro",
+      "status": "closed",
+      "createdAt": "2026-08-09T09:31:02.419Z",
+      "replyText": "hi",
+      "repliedAt": "2026-08-09T09:31:15.972Z"
+    },
+    {
+      "id": "TICKET-261316",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "issueText": "hi",
+      "status": "closed",
+      "createdAt": "2026-08-09T12:53:07.153Z",
+      "replyText": "hi yes",
+      "repliedAt": "2026-08-09T12:53:19.435Z"
+    },
+    {
+      "id": "TICKET-633060",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "issueText": "hi",
+      "status": "closed",
+      "createdAt": "2026-08-09T12:55:43.530Z",
+      "replyText": "g bhai jamnm",
+      "repliedAt": "2026-08-09T12:56:05.846Z"
+    },
+    {
+      "id": "TICKET-478768",
+      "userId": "6506288872",
+      "username": "Hussain_xd",
+      "issueText": "hi bro plz help me",
+      "status": "closed",
+      "createdAt": "2026-08-11T03:43:47.715Z",
+      "replyText": "yes bro",
+      "repliedAt": "2026-08-11T03:44:07.549Z"
+    }
+  ],
+  "giftCodes": {
+    "GIFT_100_SCK3VOM0": {
+      "code": "GIFT_100_SCK3VOM0",
+      "amount": 100,
+      "createdBy": "6506288872",
+      "createdAt": "2026-08-12T09:38:07.547Z",
+      "isUsed": true,
+      "usedBy": "999888777",
+      "usedAt": "2026-08-12T09:38:07.563Z"
+    },
+    "GIFT_10_ZPWGYFEP": {
+      "code": "GIFT_10_ZPWGYFEP",
+      "amount": 10,
+      "createdBy": "6506288872",
+      "createdAt": "2026-08-12T09:40:18.114Z",
+      "isUsed": true,
+      "usedBy": "6506288872",
+      "usedAt": "2026-08-12T09:40:35.251Z"
+    },
+    "GIFT_0_K2JK4T3Y": {
+      "code": "GIFT_0_K2JK4T3Y",
+      "amount": 0.03,
+      "createdBy": "6506288872",
+      "createdAt": "2026-08-12T10:15:00.982Z",
+      "isUsed": true,
+      "usedBy": "5603246329",
+      "usedAt": "2026-08-12T10:15:42.749Z"
+    },
+    "GIFT_50_XZAGG9J8": {
+      "code": "GIFT_50_XZAGG9J8",
+      "amount": 50,
+      "createdBy": "6506288872",
+      "createdAt": "2026-08-12T12:01:21.735Z",
+      "isUsed": true,
+      "usedBy": "6506288872",
+      "usedAt": "2026-08-12T12:01:33.035Z"
+    },
+    "GIFT_1_VT1MM69J": {
+      "code": "GIFT_1_VT1MM69J",
+      "amount": 1,
+      "createdBy": "6506288872",
+      "createdAt": "2026-08-13T05:11:13.795Z",
+      "isUsed": false,
+      "usedBy": null,
+      "usedAt": null
+    },
+    "GIFT_10_VQ8DO5R8": {
+      "code": "GIFT_10_VQ8DO5R8",
+      "amount": 10,
+      "createdBy": "6506288872",
+      "createdAt": "2026-08-16T03:51:46.789Z",
+      "isUsed": true,
+      "usedBy": "6506288872",
+      "usedAt": "2026-08-16T03:52:01.117Z"
+    }
+  },
+  "coupons": []
+}
